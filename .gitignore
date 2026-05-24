@@ -1,0 +1,38 @@
+# Environment
+.env
+.env.local
+
+# Model checkpoints (too large to push)
+/models/
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Raw dataset
+data/raw/
+data/processed/
+
+# Results and output
+results/reports/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+
+# Notebook output
+notebooks/.ipynb_checkpoints/
+
+# Next.js
+web/.next/
+web/node_modules/
+web/.env.local
+
+# OS
+.DS_Store
+Thumbs.db
